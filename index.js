@@ -1,6 +1,7 @@
 const ron = document.querySelector('#ron')
 const dani = document.querySelector('#dani')
 const result = document.querySelector('#result')
+const resultSubstitutes = document.querySelector('#resultSubstitutes')
 const turn = document.querySelector('#turn')
 const footer = document.querySelector('footer')
 const roll = document.querySelector('#roll')
@@ -28,6 +29,7 @@ if (start == 1) {
 function rollDice(player) {
     const dice1 = Math.floor(Math.random() * 6) + 1
     const dice2 = Math.floor(Math.random() * 6) + 1
+    resultSubstitutes.style.display = 'none'
     result.style.display = 'flex'
     result.innerText = `Dice 1: ${dice1} ~~~ Dice 2: ${dice2}`
     if (dice1 === dice2) {
@@ -61,4 +63,6 @@ pass.addEventListener(('click'), () => {
     roll.style.display = 'flex'
     pass.style.display = 'none'
     result.style.display = 'none'
+    resultSubstitutes.style.display = 'flex'
+
 })

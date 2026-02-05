@@ -36,6 +36,12 @@ main div {
     margin: 1.5rem;
 }
 
+#resultSubstitutes {
+    height: 3rem;
+    width: 20rem;
+    margin: 1.5rem;
+}
+
 #turn {
     display: flex;
     justify-content: center;
